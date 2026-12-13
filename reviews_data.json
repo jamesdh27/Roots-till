@@ -1,9 +1,20 @@
 [
     {
-        "author": "James Smith",
+        "author": "Brittany Walker",
         "rating": 5,
         "source": "Google",
         "date": "a day ago",
+        "text": "Came this Friday afternoon, food was lovely and staff was brilliant. Thank you👍🥰",
+        "tags": [
+            "food",
+            "service"
+        ]
+    },
+    {
+        "author": "James Smith",
+        "rating": 5,
+        "source": "Google",
+        "date": "4 days ago",
         "text": "Love this place followed it since Beverley, does the best zombie. Tom was great as well made us feel so welcome",
         "tags": [
             "drinks"
@@ -13,7 +24,7 @@
         "author": "Gemma Taylor",
         "rating": 5,
         "source": "Google",
-        "date": "4 days ago",
+        "date": "6 days ago",
         "text": "Just want to say thankyou for last night from us getting there to leaving service was incredible staff couldn't do enough for us.\nThe room upstairs was a great personal touch making it more private\n\nChloe was absolutely amazing nothing was to much for her she worked her socks off.\n\nAnd the food wow everyone mentioned how amazing it was 100% recommend my son had the best 18th birthday night thankyou",
         "tags": [
             "food",
@@ -71,7 +82,7 @@
         "author": "Smiley Riley",
         "rating": 5,
         "source": "Google",
-        "date": "4 weeks ago",
+        "date": "a month ago",
         "text": "Riz is amazing, great drinks and prices, lovely atmosphere too, outside space is lovely too with heaters.",
         "tags": [
             "drinks",
@@ -83,7 +94,7 @@
         "author": "Tom Garforth",
         "rating": 5,
         "source": "Google",
-        "date": "4 weeks ago",
+        "date": "a month ago",
         "text": "Riz and Hamza served us excellently, great customer service and atmosphere",
         "tags": [
             "service",
@@ -94,20 +105,10 @@
         "author": "Etihadair Maude",
         "rating": 5,
         "source": "Google",
-        "date": "4 weeks ago",
+        "date": "a month ago",
         "text": "excellent service, Riz, Hamza serve the best pints ever",
         "tags": [
             "drinks",
-            "service"
-        ]
-    },
-    {
-        "author": "Leona Gibbons",
-        "rating": 5,
-        "source": "Google",
-        "date": "a month ago",
-        "text": "£14.99 for the best roast dinner you'll ever have in Hull. Staff are so lovely and helpful and nothings too much hassle.",
-        "tags": [
             "service"
         ]
     }
