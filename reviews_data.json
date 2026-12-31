@@ -1,5 +1,15 @@
 [
     {
+        "author": "21stCenturyDanceClub - House Music",
+        "rating": 5,
+        "source": "Google",
+        "date": "2 days ago",
+        "text": "Left a rating only.",
+        "tags": [
+            "vibe"
+        ]
+    },
+    {
         "author": "Brittany Walker",
         "rating": 5,
         "source": "Google",
@@ -14,7 +24,7 @@
         "author": "James Smith",
         "rating": 5,
         "source": "Google",
-        "date": "2 weeks ago",
+        "date": "3 weeks ago",
         "text": "Love this place followed it since Beverley, does the best zombie. Tom was great as well made us feel so welcome",
         "tags": [
             "drinks"
@@ -35,7 +45,7 @@
         "author": "Steve",
         "rating": 1,
         "source": "Google",
-        "date": "4 weeks ago",
+        "date": "a month ago",
         "text": "Awful place. Avoid. Prices are outrageous and door staff are a disgrace",
         "tags": [
             "service",
@@ -99,17 +109,6 @@
         "tags": [
             "service",
             "vibe"
-        ]
-    },
-    {
-        "author": "Etihadair Maude",
-        "rating": 5,
-        "source": "Google",
-        "date": "a month ago",
-        "text": "excellent service, Riz, Hamza serve the best pints ever",
-        "tags": [
-            "drinks",
-            "service"
         ]
     }
 ]
