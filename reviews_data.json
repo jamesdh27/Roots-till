@@ -1,9 +1,19 @@
 [
     {
+        "author": "Gozie IHEJIUREME",
+        "rating": 5,
+        "source": "Google",
+        "date": "2 hours ago",
+        "text": "Left a rating only.",
+        "tags": [
+            "vibe"
+        ]
+    },
+    {
         "author": "21stCenturyDanceClub - House Music",
         "rating": 5,
         "source": "Google",
-        "date": "2 days ago",
+        "date": "3 days ago",
         "text": "Left a rating only.",
         "tags": [
             "vibe"
@@ -98,17 +108,6 @@
             "drinks",
             "vibe",
             "value"
-        ]
-    },
-    {
-        "author": "Tom Garforth",
-        "rating": 5,
-        "source": "Google",
-        "date": "a month ago",
-        "text": "Riz and Hamza served us excellently, great customer service and atmosphere",
-        "tags": [
-            "service",
-            "vibe"
         ]
     }
 ]
